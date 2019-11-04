@@ -1,4 +1,4 @@
-[Project Proposal](https://github.com/Wayne-86/U-District-Fire-Responses/Project-Proposal.md)
+[Project Proposal](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Project-Proposal)
 * [1.0 Introduction](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/1.0-Introduction)
 * [2.0 Research Questions](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/2.0-Research-Questions)
 * [3.0 Possible data sets](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/3.0-Possible-data-sets)
