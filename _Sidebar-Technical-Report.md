@@ -5,4 +5,5 @@
 * [4.0 Information Visualizations](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/4.0-Information-Visualizations)
 * [5.0 Technical Description of Shiny Application](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/5.0-Technical-Description-of-Shiny-Application)
 * [6.0 Conclusion](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/6.0-Conclusion)
-* [7.0 References](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/7.0-References)
+* [7.0 Acknowledgements](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/7.0-Acknowledgements)
+* [8.0 References](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/8.0-References)
