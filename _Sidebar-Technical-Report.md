@@ -8,6 +8,5 @@
 * [7.0 Acknowledgements](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/7.0-Acknowledgements)
 * [8.0 References](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/8.0-References)
 * [Appendix 1: Data Dictionary](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Appendix-1:-Data-Dictionary)
-* [Appendix 2: Reflections](
-https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Appendix-2:-Reflections)
+* [Appendix 2: Reflections](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Appendix-2:-Reflections)
 * [Appendix 3: Use of Envisioning Cards](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Appendix-3:-Use-of-Envisioning-Cards)
