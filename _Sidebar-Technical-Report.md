@@ -4,5 +4,5 @@
 * [3.0 The Data Set](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/3.0-The-Data-Set)
 * [4.0 Information Visualizations](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/4.0-Information-Visualizations)
 * [5.0 Technical Description of Shiny Application](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/5.0-Technical-Description-of-Shiny-Application)
-* [6.0 Questions for Teaching Team](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/6.0-Questions-for-Teaching-Team)
+* [6.0 Conclusion](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/6.0-Conclusion)
 * [7.0 References](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/7.0-References)
