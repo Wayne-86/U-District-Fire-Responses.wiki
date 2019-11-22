@@ -1,4 +1,5 @@
 ## [Technical Report](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Technical-Report)
+* [Project Proposal](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Project-Proposal)
 * [1.0 Introduction](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/1.0-Introduction)
 * [2.0 Research Questions](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/2.0-Research-Questions)
 * [3.0 The Data Set](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/3.0-The-Data-Set)
@@ -10,4 +11,3 @@
 * [Appendix 1: Data Dictionary](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Appendix-1:-Data-Dictionary)
 * [Appendix 2: Reflections](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Appendix-2:-Reflections)
 * [Appendix 3: Use of Envisioning Cards](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Appendix-3:-Use-of-Envisioning-Cards)
-* [Project Proposal](https://github.com/Wayne-86/U-District-Fire-Responses/wiki/Project-Proposal)
